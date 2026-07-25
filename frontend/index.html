@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jam With Vibe — Live Music &amp; Event Experiences</title>
+<meta name="description" content="Jam With Vibe curates house jam sessions, open mics, live gigs and custom music events. Book, perform, or volunteer with us.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="assets/logo.jpg">
+</head>
+<body>
+
+<!-- grain / noise overlay -->
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===================== NAV ===================== -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">
+      <img src="assets/logo.jpg" alt="Jam With Vibe logo" class="brand-logo">
+      <span class="brand-text">JAM <em>with vibe</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#events" class="nav-link">Events</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#performers" class="nav-link">Perform</a>
+      <a href="#volunteers" class="nav-link">Volunteer</a>
+      <a href="#tickets" class="nav-link">Tickets</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#tickets" class="nav-cta">Book a spot</a>
+
+    <button class="burger" id="burgerBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="home" class="hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="eq-field" id="eqField" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow eyebrow-stamp">est. for the ones who show up with an instrument &amp; leave with a band</p>
+      <h1 class="hero-title">
+        <span class="line">WE DON'T BOOK EVENTS.</span>
+        <span class="line accent-line">WE BOOK <span class="marker">a whole vibe.</span></span>
+      </h1>
+      <p class="hero-sub">House jam sessions. Open mics. Rooftop gigs. Full-blown showcases.
+        Jam With Vibe turns any room into the room everyone's talking about on Monday.</p>
+
+      <div class="hero-actions">
+        <a href="#tickets" class="btn btn-primary">Grab a ticket</a>
+        <a href="#events" class="btn btn-ghost">See what's on</a>
+      </div>
+
+      <div class="hero-eq" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </div>
+
+    <a href="#events" class="scroll-cue" aria-label="Scroll to events">
+      <span>scroll</span>
+      <i></i>
+    </a>
+  </section>
+
+  <!-- ===================== MARQUEE STRIP ===================== -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>JAM WITH VIBE ★ HOUSE PARTIES ★ OPEN MICS ★ LIVE GIGS ★ ARTIST SHOWCASES ★ CUSTOM SETS ★ </span>
+      <span>JAM WITH VIBE ★ HOUSE PARTIES ★ OPEN MICS ★ LIVE GIGS ★ ARTIST SHOWCASES ★ CUSTOM SETS ★ </span>
+    </div>
+  </div>
+
+  <!-- ===================== EVENTS ===================== -->
+  <section id="events" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">what we throw</p>
+      <h2 class="section-title">Pick your <span class="marker">flavour</span> of chaos</h2>
+      <p class="section-sub">Every event is BYO-energy. Here's what's usually on the menu — happy to cook up something custom too.</p>
+    </div>
+
+    <div class="ticket-grid">
+
+      <article class="ticket-card reveal">
+        <div class="ticket-card-top">
+          <span class="ticket-tag">intimate</span>
+          <h3>House Jam Sessions</h3>
+        </div>
+        <p>Living room, terrace, garage — instruments in a circle, nobody's an audience. We bring the gear, the playlist of chords, and the strangers who become your band.</p>
+        <div class="ticket-perf" aria-hidden="true"></div>
+      </article>
+
+      <article class="ticket-card reveal">
+        <div class="ticket-card-top">
+          <span class="ticket-tag">open floor</span>
+          <h3>Open Mic Nights</h3>
+        </div>
+        <p>Five minutes, one stage, zero judgment. Poets, singer-songwriters, stand-up, first-timers who've never held a mic before — everyone gets their slot.</p>
+        <div class="ticket-perf" aria-hidden="true"></div>
+      </article>
+
+      <article class="ticket-card reveal">
+        <div class="ticket-card-top">
+          <span class="ticket-tag">private</span>
+          <h3>House Parties</h3>
+        </div>
+        <p>Birthdays, breakups, "just because" — we design the sound, the setlist and the lighting so your house party gets talked about for the rest of the year.</p>
+        <div class="ticket-perf" aria-hidden="true"></div>
+      </article>
+
+      <article class="ticket-card reveal">
+        <div class="ticket-card-top">
+          <span class="ticket-tag">full stage</span>
+          <h3>Live Gigs &amp; Showcases</h3>
+        </div>
+        <p>Real stage, real crowd, real sound engineer. We curate lineups of independent artists and give them a proper room to be loud in.</p>
+        <div class="ticket-perf" aria-hidden="true"></div>
+      </article>
+
+      <article class="ticket-card reveal">
+        <div class="ticket-card-top">
+          <span class="ticket-tag">campus</span>
+          <h3>College &amp; Corporate Fests</h3>
+        </div>
+        <p>Fest committees and HR teams, we see you. Full production for your fest day or offsite — bands, DJs, open mic corners, the works.</p>
+        <div class="ticket-perf" aria-hidden="true"></div>
+      </article>
+
+      <article class="ticket-card reveal">
+        <div class="ticket-card-top">
+          <span class="ticket-tag">bespoke</span>
+          <h3>Custom Sessions</h3>
+        </div>
+        <p>Got a weird idea for an event? A silent jam, a rooftop unplugged set, a themed night? Tell us the vibe, we'll build the rest.</p>
+        <div class="ticket-perf" aria-hidden="true"></div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ===================== GALLERY ===================== -->
+  <section id="gallery" class="section section-dark">
+    <div class="section-head reveal">
+      <p class="eyebrow">the receipts</p>
+      <h2 class="section-title">From the last <span class="marker">jam</span></h2>
+      <p class="section-sub">A wall of what actually happened — photos and clips from sessions we've run. Tap anything to open it up.</p>
+    </div>
+
+    <div class="gallery-tabs reveal" role="tablist">
+      <button class="gtab active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button class="gtab" data-filter="photo" role="tab" aria-selected="false">Photos</button>
+      <button class="gtab" data-filter="video" role="tab" aria-selected="false">Videos</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <!-- populated by script.js -->
+    </div>
+  </section>
+
+  <!-- ===================== PERFORMERS ===================== -->
+  <section id="performers" class="section split-section">
+    <div class="split-media reveal">
+      <div class="poster-card">
+        <div class="poster-eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="poster-kicker">now casting</p>
+        <p class="poster-line">bands · vocalists · rappers</p>
+        <p class="poster-line">poets · instrumentalists</p>
+        <p class="poster-line">dj's · anyone with a set</p>
+      </div>
+    </div>
+    <div class="split-copy reveal">
+      <p class="eyebrow">for artists</p>
+      <h2 class="section-title">Get on <span class="marker">our stage</span></h2>
+      <p class="section-sub">Solo, band, or a genre nobody's heard of — if you make sound on purpose, we want to hear it. Fill the form and we'll slot you into an upcoming session or showcase.</p>
+      <ul class="check-list">
+        <li>Open to all genres, all experience levels</li>
+        <li>Sound check, stage time &amp; a real audience</li>
+        <li>We reach out within a few days of your submission</li>
+      </ul>
+      <a href="https://forms.google.com/your-performer-form-link" target="_blank" rel="noopener" class="btn btn-primary" id="performerFormLink">Apply to perform</a>
+    </div>
+  </section>
+
+  <!-- ===================== VOLUNTEERS ===================== -->
+  <section id="volunteers" class="section split-section split-reverse section-dark">
+    <div class="split-copy reveal">
+      <p class="eyebrow">for the crew</p>
+      <h2 class="section-title">Run it <span class="marker">with us</span></h2>
+      <p class="section-sub">Every jam needs hands backstage — setup, sound, hospitality, content, crowd energy. Volunteer with Jam With Vibe and get a backstage pass into how events actually come together.</p>
+      <ul class="check-list">
+        <li>Flexible roles: production, media, hosting, logistics</li>
+        <li>Certificates &amp; priority access to future events</li>
+        <li>Real experience if you're building an events / music career</li>
+      </ul>
+      <a href="https://forms.google.com/your-volunteer-form-link" target="_blank" rel="noopener" class="btn btn-primary" id="volunteerFormLink">Join the crew</a>
+    </div>
+    <div class="split-media reveal">
+      <div class="poster-card poster-card-alt">
+        <div class="poster-eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="poster-kicker">we need you on</p>
+        <p class="poster-line">production · sound</p>
+        <p class="poster-line">hosting · content</p>
+        <p class="poster-line">crowd &amp; hospitality</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TICKETS ===================== -->
+  <section id="tickets" class="section tickets-section">
+    <div class="section-head reveal">
+      <p class="eyebrow">doors are open</p>
+      <h2 class="section-title">Book your <span class="marker">spot</span></h2>
+      <p class="section-sub">Tickets for our upcoming sessions go live on these platforms. Pick one and grab yours before it's sold out.</p>
+    </div>
+
+    <div class="platform-grid reveal">
+      <a href="https://in.bookmyshow.com/" target="_blank" rel="noopener" class="platform-card" id="bookmyshowLink">
+        <span class="platform-name">BookMyShow</span>
+        <span class="platform-note">Official ticketing partner</span>
+        <span class="platform-go">Book now →</span>
+      </a>
+      <a href="https://www.district.in/" target="_blank" rel="noopener" class="platform-card" id="districtLink">
+        <span class="platform-name">District</span>
+        <span class="platform-note">By Zomato — quick checkout</span>
+        <span class="platform-go">Book now →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section section-dark contact-section">
+    <div class="section-head reveal">
+      <p class="eyebrow">say hey</p>
+      <h2 class="section-title">Let's <span class="marker">talk vibe</span></h2>
+      <p class="section-sub">Questions, collabs, venue ideas, or you just want in on the next jam — reach out.</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-cards reveal">
+        <a href="mailto:hello@jamwithvibe.com" class="contact-card" id="emailLink">
+          <span class="contact-icon" aria-hidden="true">✉</span>
+          <span class="contact-label">Email us</span>
+          <span class="contact-value">hello@jamwithvibe.com</span>
+        </a>
+        <a href="https://instagram.com/jamwithvibe" target="_blank" rel="noopener" class="contact-card" id="instaLink">
+          <span class="contact-icon" aria-hidden="true">@</span>
+          <span class="contact-label">Instagram</span>
+          <span class="contact-value">@jamwithvibe</span>
+        </a>
+        <a href="https://chat.whatsapp.com/your-community-invite-link" target="_blank" rel="noopener" class="contact-card" id="whatsappLink">
+          <span class="contact-icon" aria-hidden="true">☏</span>
+          <span class="contact-label">WhatsApp community</span>
+          <span class="contact-value">Join the group chat</span>
+        </a>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required placeholder="What do we call you?">
+        </div>
+        <div class="form-row">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required placeholder="you@example.com">
+        </div>
+        <div class="form-row">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" required rows="4" placeholder="Tell us what's on your mind..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" id="contactSubmit">Send message</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.jpg" alt="Jam With Vibe logo" class="footer-logo">
+      <p>JAM <em>with vibe</em></p>
+    </div>
+    <p class="footer-tag">Every room has a soundtrack. We just plug it in.</p>
+    <p class="footer-copy">© <span id="year"></span> Jam With Vibe. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ===================== LIGHTBOX ===================== -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <div class="lightbox-inner" id="lightboxInner"></div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

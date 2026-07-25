@@ -1,0 +1,13 @@
+{
+  "name": "jam-with-vibe-backend",
+  "version": "1.0.0",
+  "description": "Backend server for the Jam With Vibe events website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+npm-debug.log
+.vscode
+.git
+backend/data/messages.json
+backend/node_modules
+Dockerfile
+docker-compose.yml
+.dockerignore
